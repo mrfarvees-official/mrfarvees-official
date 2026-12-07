@@ -59,19 +59,6 @@ Currently exploring RAG, LLM applications, and neural networks.
  
 `Multi-Tenancy` `RBAC` `PBAC` `REST APIs` `RAG` `LLM Tool Calling` `Audit Logging` `Database Isolation` `Vitest` `Rate Limiting`
  
----
- 
-## 🚀 Featured Projects
- 
-| Project | Description | Stack |
-|---|---|---|
-| **PeopleOps** | Multi-tenant HR platform with configurable modules and PBAC | Next.js, TypeScript, Prisma, MySQL |
-| **ReconLite** | Passive website security inspection tool | Next.js, TypeScript, Node.js |
-| **Chatbot** | RAG-based document assistant with hybrid retrieval | Next.js, SQLite, Drizzle |
-| **Site Agent** | AI-powered browser automation extension | TypeScript, Chrome Manifest V3 |
- 
----
- 
 ## 📊 GitHub Activity
  
 <p align="center">
