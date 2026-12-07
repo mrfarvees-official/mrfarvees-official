@@ -71,11 +71,11 @@ Currently exploring RAG, LLM applications, and neural networks.
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrfarvees-official&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrfarvees-official&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mrfarvees-official&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrfarvees-official&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <b>Building • Learning • Engineering</b><br/>
+  <strong>Building · Learning · Engineering</strong><br/>
   <a href="https://farvees.xyz">farvees.xyz</a>
 </p>
