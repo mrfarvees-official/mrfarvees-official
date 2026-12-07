@@ -85,11 +85,6 @@ Currently exploring RAG, LLM applications, and neural networks.
   <img width="80%" src="https://streak-stats.demolab.com?user=mrfarvees-official&theme=tokyonight&hide_border=true" />
 </p>
  
-<!-- <p align="center">
-  <!-- Contribution heatmap for the past year -->
-  <img width="95%" src="https://ghchart.rshah.org/7aa2f7/mrfarvees-official" alt="Contribution heatmap" />
-</p> -->
- 
 <p align="center">
   <strong>Building · Learning · Engineering</strong><br/>
   <a href="https://farvees.xyz">farvees.xyz</a>
