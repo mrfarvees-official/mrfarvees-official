@@ -10,9 +10,7 @@
  
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mrfarvees-official&label=Profile%20views&color=7aa2f7&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/mrfarvees-official?style=flat-square&color=7aa2f7&label=Followers" />
-  <img src="https://img.shields.io/github/created-at/mrfarvees-official?style=flat-square&color=7aa2f7&label=On%20GitHub%20since" />
-</p>
+  <img src="https://img.shields.io/github/followers/mrfarvees-official?style=flat-square&color=7aa2f7&label=Followers" /></p>
  
 I'm a Full-Stack Developer focused on building secure, scalable web applications and backend systems.  
 Experienced in multi-tenant architecture, REST APIs, and access control (RBAC/PBAC).  
