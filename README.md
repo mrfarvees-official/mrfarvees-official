@@ -1,93 +1,82 @@
-# Hi, I'm Farvees 👋
+# 👋 Hi, I'm Saroath Farvees
 
-### Software Engineer | Full-Stack Development | Backend Engineering | Applied AI
+<h3 align="center">Full-Stack Developer | Backend Engineer | AI Enthusiast</h3>
 
-I build web applications, backend systems, APIs, and developer-focused solutions. I enjoy understanding how systems work internally, designing maintainable architectures, and turning complex technical ideas into practical software.
+<p align="center">
+  <a href="https://farvees.xyz">🌐 Portfolio</a> •
+  <a href="https://www.linkedin.com/in/saroath-farvees">💼 LinkedIn</a> •
+  <a href="mailto:jmsaroathfarvees@gmail.com">📧 Email</a>
+</p>
 
-- 🔭 **Building:** Full-stack applications, multi-tenant platforms, and reusable developer tools.
-- ⚙️ **Backend:** Node.js, Laravel, REST APIs, authentication, authorization, and system architecture.
-- 🎨 **Frontend:** React, Next.js, TypeScript, and modern web interfaces.
-- 🧠 **Exploring:** Neural networks, RNNs, NumPy, backpropagation, and optimization algorithms.
-- ☁️ **Infrastructure:** Linux, Docker, Kubernetes, AWS, and CI/CD.
-- 📚 **Engineering interests:** Distributed systems, database architecture, software design, and performance optimization.
+I'm a Full-Stack Developer focused on building secure, scalable web applications and backend systems.  
+Experienced in multi-tenant architecture, REST APIs, and access control (RBAC/PBAC).  
+I work with modern frontend and backend technologies, database systems, and AI integrations.  
+Currently exploring RAG, LLM applications, and neural networks.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### Languages
-JavaScript · TypeScript · PHP · Python · Java
+**Languages**
 
-### Frontend Development
-React · Next.js · HTML5 · CSS3 · Tailwind CSS
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Backend Development
-Node.js · Laravel · Express.js · Spring Boot · RESTful APIs
+**Frontend**
 
-### Databases
-PostgreSQL · MySQL · MongoDB · Redis
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### DevOps & Infrastructure
-Linux · Docker · Kubernetes · AWS · Nginx · GitHub Actions · CI/CD
+**Backend & Databases**
 
-### Engineering & Architecture
-Multi-Tenant Architecture · Authentication & Authorization · API Design · Database Modeling · Microservices · Testing
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 
-### AI & Machine Learning Foundations
-Python · NumPy · Neural Networks · RNNs · Activation Functions · Backpropagation · Gradient Descent · Optimization Algorithms
+**AI & Integrations**
+
+![OpenAI](https://img.shields.io/badge/OpenAI_SDK-412991?style=for-the-badge&logo=openai&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+
+**Core Concepts**
+
+`Multi-Tenancy` `RBAC` `PBAC` `REST APIs` `RAG` `LLM Tool Calling` `Audit Logging` `Database Isolation` `Vitest` `Rate Limiting`
 
 ---
 
 ## 🚀 Featured Projects
 
-### Opsly
-**Multi-Tenant Database Management Platform**
-
-Developing a platform focused on tenant database management, controlled database operations, and operational safety.
-
-Tech: Next.js · TypeScript · Drizzle ORM · PostgreSQL · Vitest
-
-[Repository](https://github.com/mrfarvees-official/opsly)
-
-### PeopleOps
-**Human Resource Management Platform**
-
-Building a full-stack HR platform with server-rendered authentication, permission-based access control, and database-backed application architecture.
-
-Tech: Next.js · TypeScript · Prisma · MySQL · RBAC/PBAC
-
-[Repository](https://github.com/mrfarvees-official/peopleops)
-
-### Neural Network Utilities
-**From-Scratch Neural Network Development**
-
-Exploring neural network fundamentals by implementing reusable mathematical and optimization utilities using Python and NumPy.
-
-Topics: Activations · Gradients · Gradient Checking · Adam Optimizer · RNN Fundamentals
-
----
-
-## 🧠 Currently Learning
-
-- Understanding neural networks mathematically.
-- Implementing machine learning algorithms from scratch.
-- Improving backend architecture and distributed systems knowledge.
-- Exploring container orchestration and cloud infrastructure.
-- Writing reusable, testable, and maintainable software.
+| Project | Description | Stack |
+|---|---|---|
+| **PeopleOps** | Multi-tenant HR platform with configurable modules and PBAC | Next.js, TypeScript, Prisma, MySQL |
+| **ReconLite** | Passive website security inspection tool | Next.js, TypeScript, Node.js |
+| **Chatbot** | RAG-based document assistant with hybrid retrieval | Next.js, SQLite, Drizzle |
+| **Site Agent** | AI-powered browser automation extension | TypeScript, Chrome Manifest V3 |
 
 ---
 
 ## 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mrfarvees-official&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mrfarvees-official&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrfarvees-official&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mrfarvees-official&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-## 🤝 Let's Connect
-
-- 🌐 Portfolio: https://farvees.xyz
-- 💻 GitHub: https://github.com/mrfarvees-official
-
-I'm always interested in interesting engineering challenges, collaboration, and opportunities to build useful software.
+<p align="center">
+  <b>Building • Learning • Engineering</b><br/>
+  <a href="https://farvees.xyz">farvees.xyz</a>
+</p>
