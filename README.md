@@ -86,8 +86,8 @@ Currently exploring RAG, LLM applications, and neural networks.
 </p>
  
 <p align="center">
-  <!-- Contribution graph over the last 31 days -->
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrfarvees-official&theme=tokyo-night&hide_border=true&area=true" />
+  <!-- Contribution heatmap for the past year -->
+  <img width="95%" src="https://ghchart.rshah.org/7aa2f7/mrfarvees-official" alt="Contribution heatmap" />
 </p>
  
 <p align="center">
